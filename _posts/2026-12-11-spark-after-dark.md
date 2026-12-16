@@ -19,7 +19,7 @@ It was genuinely so much fun, and explaining our work without a single slide of 
 
 Both of my BMEN 602 talks this term ended up showing up tonight. In my [industry pitch]({% post_url 2026-11-16-dont-shrink-start-something %}), I argued that industry is any vehicle that carries research beyond the journal, including a conversation at a community event, and I closed with "don't shrink. Start something." Tonight felt like getting to actually live that out, instead of just saying it on a slide.
 
-My [first pitch]({% post_url 2026-10-05-who-does-the-thinking %}) came along too. The feedback I got there was that a point only works if everyone in the room hears it, and that what lands for one audience doesn't always land for another. That was on my mind all night. Explaining the metabolic side of OA to a room full of people from every background meant saying it plainly, checking that it landed, and saying it again a different way when it didn't.
+My [first pitch]({% post_url 2026-10-05-who-does-the-thinking %}) came along too. The feedback I got there was that a point only works if everyone in the room hears it, and that what lands for one audience doesn't always land for another. That was on my mind all night. Explaining the metabolic side of OA to a room full of people from every background meant saying it plainly and making sure the point actually landed.
 
 ### The part I can't stop thinking about
 
