@@ -44,7 +44,62 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-welcome-to-my-blog",
+        },{id: "post-science-after-dark-at-telus-spark",
+        
+          title: "Science After Dark at TELUS Spark",
+        
+        description: "Sharing our research on obesity and knee osteoarthritis at Spark After Dark, and a few thoughts on who actually gets access to science.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/spark-after-dark/";
+          
+        },
+      },{id: "post-don-39-t-shrink-start-something",
+        
+          title: "Don&#39;t Shrink. Start Something.",
+        
+        description: "My BMEN 602 industry pitch on why I used to fear industry, and why I changed my mind.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/dont-shrink-start-something/";
+          
+        },
+      },{id: "post-presenting-at-ab-bme-2026",
+        
+          title: "Presenting at AB BME 2026",
+        
+        description: "Skinned papillary muscle mechanics after diet-induced obesity, from my poster at the 27th Alberta Biomedical Engineering Conference.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ab-bme-2026-poster/";
+          
+        },
+      },{id: "post-who-does-the-thinking",
+        
+          title: "Who Does the Thinking?",
+        
+        description: "My BMEN 602 pitch on AI, academic writing, and what we lose when we stop wrestling with our own ideas.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/who-does-the-thinking/";
+          
+        },
+      },{id: "post-i-won-a-cihr-scholarship",
+        
+          title: "I Won a CIHR Scholarship!",
+        
+        description: "I&#39;ve been awarded a CIHR Canada Graduate Research Scholarship – Master&#39;s to fund my MSc.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/cihr-cgrs-m-award/";
+          
+        },
+      },{id: "post-welcome-to-my-blog",
         
           title: "Welcome to My Blog",
         
@@ -108,6 +163,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2025/back-from-kananaskis/";
+          
+        },
+      },{id: "post-presenting-at-ab-bme-2025",
+        
+          title: "Presenting at AB BME 2025",
+        
+        description: "Left ventricular structure in female rats after a high-fat, high-sucrose diet, from my poster at the Alberta Biomedical Engineering Conference.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/ab-bme-2025-poster/";
           
         },
       },{id: "post-gone-to-kannanaskis",
