@@ -165,17 +165,6 @@ ninja.data = [{
             window.location.href = "/blog/2025/back-from-kananaskis/";
           
         },
-      },{id: "post-presenting-at-ab-bme-2025",
-        
-          title: "Presenting at AB BME 2025",
-        
-        description: "Left ventricular structure in female rats after a high-fat, high-sucrose diet, from my poster at the Alberta Biomedical Engineering Conference.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2025/ab-bme-2025-poster/";
-          
-        },
       },{id: "post-gone-to-kannanaskis",
         
           title: "Gone to Kannanaskis",
@@ -185,6 +174,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2025/gone-to-kannanaskis/";
+          
+        },
+      },{id: "post-presenting-at-ab-bme-2025",
+        
+          title: "Presenting at AB BME 2025",
+        
+        description: "Left ventricular structure in female rats after a high-fat, high-sucrose diet, from my poster at the Alberta Biomedical Engineering Conference.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/ab-bme-2025-poster/";
           
         },
       },{id: "post-the-reality-of-muscle-fiber-isolation",
