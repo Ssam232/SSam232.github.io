@@ -15,13 +15,17 @@ The best part was being able to hand people something they could actually use. I
 
 It was genuinely so much fun, and explaining our work without a single slide of jargon was a challenge in the best way.
 
+### Following through on my pitch
+
+Less than a month ago, I stood up in my BMEN 602 industry pitch and argued that [industry is any vehicle that carries research beyond the journal]({% post_url 2026-11-16-dont-shrink-start-something %}), including a conversation at a community event. I closed it with "don't shrink. Start something." Tonight felt like getting to actually live that out, instead of just saying it on a slide.
+
 ### The part I can't stop thinking about
 
 Nights like this make one thing really obvious to me: the people who most need research are often the ones with the least access to it.
 
 Most research ends up in journals that sit behind paywalls. The conferences where findings get shared cost hundreds of dollars to attend. And even when someone does get their hands on a paper, it's usually written in a language that only makes sense if you've spent years training to read it. That's a real barrier to entry, and it's one we built ourselves.
 
-Meanwhile, the gap gets filled by whoever is loudest. A reel can reach a million people in a day while the study it's loosely based on gets read a few dozen times. The conversation about our research happens with or without us. The only question is whether we're part of it.
+Meanwhile, the gap gets filled by whoever is loudest. In my pitch, that was a reel with over a million views next to a paper with forty reads. The conversation about our research happens with or without us. The only question is whether we're part of it.
 
 If our research is meant to improve people's lives, and we can't get it to them, have we actually succeeded?
 
