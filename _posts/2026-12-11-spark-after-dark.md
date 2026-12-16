@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Science After Dark at TELUS Spark
-date: 2026-12-11 23:30:00-0600
+date: 2026-12-11 12:00:00-0600
 description: Sharing our research on obesity and knee osteoarthritis at Spark After Dark, and a few thoughts on who actually gets access to science.
 tags: outreach science-communication research
 categories: Outreach
