@@ -13,7 +13,7 @@ Our station was all about how diet-induced obesity affects the joints, specifica
 
 The best part was being able to hand people something they could actually use. In line with what our studies have found, we encouraged people to add more fibre to their diet and to make aerobic exercise part of their routine. Those are small, practical changes, and they came straight out of the research.
 
-It was genuinely so much fun. People asked great questions, some of them ones I'd never thought to ask myself, and explaining our work without a single slide of jargon was a challenge in the best way.
+It was genuinely so much fun, and explaining our work without a single slide of jargon was a challenge in the best way.
 
 ### The part I can't stop thinking about
 
