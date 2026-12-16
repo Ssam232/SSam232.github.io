@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Undergraduate Student in Kinesiology | University of Calgary
+subtitle: MSc Student in Biomedical Engineering | University of Calgary
 
 profile:
   align: right
@@ -28,8 +28,10 @@ latest_posts:
 
 Welcome to my personal website!
 
-I am currently completing my final year of undergraduate studies in **Kinesiology**. Alongside my coursework, I am conducting my Honours Thesis at the **Herzog Lab**.
+I am an **MSc student in Biomedical Engineering** at the University of Calgary, doing my research in the **Herzog Lab**. My master's is supported by a **CIHR Canada Graduate Research Scholarship – Master's (CGRS-M)**.
 
-My research is primarily focused on investigating the **structural and mechanical impacts of obesity on the left ventricle** in rat models. Through this work, I aim to contribute to a deeper understanding of cardiovascular biomechanics and how metabolic conditions affect heart function.
+Before starting my master's, I completed my **BSc in Kinesiology** at the University of Calgary, where my Honours Thesis in the Herzog Lab investigated the **structural and mechanical impacts of obesity on the heart** in rat models. Today my work focuses on **muscle mechanics and physiology** in rat models, and on how factors like diet, metabolic health, and sex shape the way muscle works.
+
+Outside the lab, I care a lot about getting research out of journals and into the hands of the people it is meant to help, whether that is through talks, outreach events, or this blog.
 
 Feel free to explore my site to learn more about my background, current projects, and academic journey.

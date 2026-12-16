@@ -9,11 +9,11 @@ last_name: Ahmed
 contact_note: >
   Feel free to reach out via email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Abdul-Samad Ahmed — Kinesiology student and researcher at the University of Calgary.
+  Abdul-Samad Ahmed — MSc Biomedical Engineering student and researcher at the University of Calgary.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: kinesiology, biomechanics, cardiac-research, university-of-calgary, honors-thesis
+keywords: biomedical-engineering, kinesiology, biomechanics, muscle-physiology, cardiac-research, university-of-calgary, cihr
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -91,7 +91,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Research Chronicles # blog_name will be displayed in your blog page
-blog_description: Kinesiology research, lab life, and academic journey
+blog_description: Biomedical engineering and kinesiology research, lab life, and academic journey
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
