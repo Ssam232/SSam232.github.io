@@ -2,17 +2,17 @@
 layout: post
 title: WISE Research Night
 date: 2026-10-29 12:00:00-0600
-description: Representing the Herzog Lab at WISE Research Night and talking to undergrads about my honours thesis.
-tags: outreach wise research
+description: Repping the Herzog Lab at WISE Research Night and trying to get more undergrads into research.
+tags: outreach wise
 categories: Outreach
 ---
 
-This afternoon I was at **WISE Research Night**, put on by Women in Science and Engineering here at UCalgary, representing the Herzog Lab with my labmate Rose.
+This afternoon Rose and I represented the Herzog Lab at **WISE Research Night**, put on by Women in Science and Engineering here at UCalgary.
 
-The night is built for undergrads who are curious about research but don't know where to start. Our job was to show what our group in the Human Performance Lab does, and to invite undergrads, especially women in science and engineering, to come get involved with us.
+The whole night is about getting undergrads into research, and our goal was pretty simple: show people what our lab actually does and invite them to get involved, especially women in science and engineering.
 
-We carried a pile of old lab posters and banners over from the HPL, and I brought my own poster from my honours thesis on the mechanics of skinned papillary muscle bundles. That's what I talked about at our table.
+Getting set up was half the fun. We raided the HPL for every old lab poster and banner we could find and carried the whole pile over. I brought my honours poster too, so I spent the night at our table talking about my thesis to anyone who stopped by.
 
-Hopefully a few of the people we talked to end up reaching out to a lab, ours or anyone's.
+If even one person ends up reaching out to a lab after tonight, ours or anyone's, I'd call that a win.
 
-Thanks to Rose for coordinating our side of things with WISE, and to the WISE team for hosting.
+Big thanks to Rose for sorting everything out with WISE, and to the WISE team for hosting. 🔬
