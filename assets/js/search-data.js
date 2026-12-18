@@ -77,6 +77,17 @@ ninja.data = [{
             window.location.href = "/blog/2026/ab-bme-2026-poster/";
           
         },
+      },{id: "post-wise-research-night",
+        
+          title: "WISE Research Night",
+        
+        description: "Repping the Herzog Lab at WISE Research Night and trying to get more undergrads into research.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/wise-research-night/";
+          
+        },
       },{id: "post-who-does-the-thinking",
         
           title: "Who Does the Thinking?",
@@ -97,6 +108,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/cihr-cgrs-m-award/";
+          
+        },
+      },{id: "post-mccaig-research-day-2026",
+        
+          title: "McCaig Research Day 2026",
+        
+        description: "Presenting my honours poster at McCaig Research Day as one of only four undergrads.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/mccaig-research-day/";
           
         },
       },{id: "post-welcome-to-my-blog",
