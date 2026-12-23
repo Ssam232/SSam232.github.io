@@ -10,6 +10,10 @@ on:
       - master
       - main
 
+# Least privilege for the workflow token
+permissions:
+  contents: read
+
 jobs:
   check:
     # available images: https://github.com/actions/runner-images#available-images

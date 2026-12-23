@@ -3,6 +3,10 @@ name: Prettify gh-pages
 on:
   workflow_dispatch:
 
+# Least privilege for the workflow token
+permissions:
+  contents: write
+
 jobs:
   format:
     runs-on: ubuntu-latest
