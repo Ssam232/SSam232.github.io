@@ -10,9 +10,9 @@ on:
       - master
       - main
 
-# Least privilege for the workflow token
+# Least privilege for the workflow token (repository_dispatch for the PR comment bot needs contents: write)
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   check:
