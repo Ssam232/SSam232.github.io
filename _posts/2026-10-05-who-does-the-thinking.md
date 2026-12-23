@@ -4,7 +4,7 @@ title: Who Does the Thinking?
 date: 2026-10-05 12:00:00-0600
 description: My BMEN 602 pitch on AI, academic writing, and what we lose when we stop wrestling with our own ideas.
 tags: presentations masters writing
-categories: Grad School
+categories: ["Grad School"]
 ---
 
 Today I gave my first pitch for BMEN 602, a three-minute talk in front of the class and the instructors. I could have picked a safe topic. Instead I picked one that made me a little uncomfortable, because it's about me.
