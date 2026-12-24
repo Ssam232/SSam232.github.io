@@ -82,12 +82,12 @@ jobs:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
       - name: Update _config.yml ⚙️
-        uses: fjogeleit/yaml-update-action@main
-        with:
-          commitChange: false
-          valueFile: "_config.yml"
-          propertyPath: "giscus.repo"
-          value: ${{ github.repository }}
+        # Plain shell edit instead of a third-party action pinned to a moving @main branch
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          sed -i -E "/^giscus:/,/^[^ #]/ s|^(  repo:).*|\1 ${REPO}|" _config.yml
+          grep -A1 "^giscus:" _config.yml
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick

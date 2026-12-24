@@ -10,6 +10,10 @@ on:
       - master
       - main
 
+# Least privilege for the workflow token (repository_dispatch for the PR comment bot needs contents: write)
+permissions:
+  contents: write
+
 jobs:
   check:
     # available images: https://github.com/actions/runner-images#available-images
