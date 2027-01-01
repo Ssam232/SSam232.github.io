@@ -19,6 +19,10 @@ on:
 env:
   URL: ""
 
+# Least privilege for the workflow token
+permissions:
+  contents: read
+
 jobs:
   check:
     # available images: https://github.com/actions/runner-images#available-images
@@ -32,15 +36,13 @@ jobs:
           ruby-version: "3.2.2"
           bundler-cache: true
       - name: Update _config.yml ⚙️
-        uses: fjogeleit/yaml-update-action@main
-        with:
-          commitChange: false
-          valueFile: "_config.yml"
-          changes: |
-            {
-              "giscus.repo": "${{ github.repository }}",
-              "baseurl": ""
-            }
+        # Plain shell edit instead of a third-party action pinned to a moving @main branch
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          sed -i -E "/^giscus:/,/^[^ #]/ s|^(  repo:).*|\1 ${REPO}|" _config.yml
+          sed -i -E 's|^baseurl:.*|baseurl: ""|' _config.yml
+          grep -A1 "^giscus:" _config.yml
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick

@@ -33,6 +33,10 @@ on:
 # THAT'S IT; YOU DON'T HAVE TO DEFINE ANYTHING IN THE FOLLOWING
 ########################################################################
 
+# Least privilege for the workflow token
+permissions:
+  contents: read
+
 jobs:
   lighthouse-badger-easy:
     runs-on: ubuntu-latest
