@@ -275,8 +275,6 @@ let determineThemeSetting = () => {
   return themeSetting;
 };
 
-// Determine the computed theme, which can be "dark" or "light". If the theme setting is
-// "system", the computed theme is determined based on the user's system preference.
 // Determine the computed theme. This site only has a dark palette (the light and dark
 // settings use the same colours), so it is always "dark". That keeps code blocks,
 // search and embeds dark for visitors whose system is set to light.
