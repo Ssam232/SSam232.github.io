@@ -54,7 +54,7 @@
             {% if entry.position %}{{ entry.position }}{% endif %}
           {% endcapture %}
 
-          {% if entry.url %}
+          {% if entry.url and entry.url != '' %}
             <h6 class="title font-weight-bold ml-1 ml-md-4">
               <a href="{{ entry.url }}">{{ position_title }}</a>
             </h6>

@@ -8,7 +8,7 @@
       {% if entry.icon %}
         <i class="{{ entry.icon }}"></i>
       {% endif %}
-      {% if entry.url %}
+      {% if entry.url and entry.url != '' %}
         <strong
           ><a href="{{ entry.url }}" target="_blank">{{ entry.name }}</a></strong
         >
@@ -20,7 +20,7 @@
         - <em>{{ entry.issuer }}</em>
       {% endif %}
 
-      {% if entry.date %}
+      {% if entry.date and entry.date != '' %}
         ({{ entry.date | split: '-' | slice: 0, 1 | join: '' }})
       {% endif %}
     </li>

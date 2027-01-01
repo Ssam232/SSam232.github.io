@@ -10,7 +10,7 @@
   --global-code-bg-color: #252525;
   --global-text-color: #{v.$white-color};
   --global-text-color-light: #a0a0a0;
-  --global-theme-color: #{v.$blue-color};
+  --global-theme-color: #4ea1f3; // lighter blue: 6.3:1 on the dark background (old #0076df was 3.8:1)
   --global-hover-color: #{v.$cyan-color};
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #151515;
@@ -75,7 +75,7 @@ html[data-theme="dark"] {
   --global-code-bg-color: #252525;
   --global-text-color: #{v.$white-color};
   --global-text-color-light: #a0a0a0;
-  --global-theme-color: #{v.$blue-color};
+  --global-theme-color: #4ea1f3; // lighter blue: 6.3:1 on the dark background (old #0076df was 3.8:1)
   --global-hover-color: #{v.$cyan-color};
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #151515;

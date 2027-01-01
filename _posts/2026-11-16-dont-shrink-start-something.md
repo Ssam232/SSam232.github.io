@@ -4,7 +4,7 @@ title: "Don't Shrink. Start Something."
 date: 2026-11-16 12:00:00-0600
 description: My BMEN 602 industry pitch on why I used to fear industry, and why I changed my mind.
 tags: presentations masters industry
-categories: Grad School
+categories: ["Grad School"]
 ---
 
 Today I gave my second BMEN 602 pitch, and this time the theme was industry. Honestly, I almost talked myself out of the angle I ended up taking, because it meant admitting something I'd believed for a long time.
